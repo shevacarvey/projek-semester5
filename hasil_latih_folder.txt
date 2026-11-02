@@ -1,7 +1,0 @@
-Dataset: dataset_latih (720 gambar, kelas ['ada_resi', 'tidak_ada_resi'])
-Fitur: HOG preprocessing + histogram warna (1812 angka)
-Akurasi latih: 1.000
-Akurasi uji: 0.972
-Confusion matrix:
-[[70  2]
- [ 2 70]]
