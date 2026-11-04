@@ -1,35 +1,4 @@
-"""
-Latih klasifikasi gambar dari FOLDER + PREPROCESSING (metode baru).
 
-Struktur dataset yang dibaca (nama subfolder = label kelas):
-    <folder_data>/ada_resi/*.jpg
-    <folder_data>/tidak_ada_resi/*.jpg
-    (nama kelas bebas — apa pun nama subfoldernya jadi labelnya)
-
-Alur tiap foto (preprocessing dulu, baru fitur, baru latih):
-  1. Buka foto -> RGB.
-  2. PREPROCESSING (metode baru, sama seperti notebook & v2):
-     grayscale -> CLAHE (clipLimit 2.0, tile 8x8) -> Bilateral Filter
-     (d=9, sigmaColor=75, sigmaSpace=75). CLAHE meratakan pencahayaan
-     tidak merata, bilateral menghaluskan tekstur kardus/plastik
-     tanpa mengaburkan tepi teks.
-  3. FITUR: HOG dari citra hasil preprocessing (resize 64x64) +
-     histogram warna RGB (3 kanal x 16 bin) -> 1.812 angka.
-     (Tahap threshold/morfologi/Canny TIDAK dipakai untuk fitur
-     classifier — tahap itu untuk deteksi label & OCR, bukan untuk
-     melatih classifier.)
-  4. MODEL: StandardScaler + SVM RBF (C=5), split latih/uji 80/20
-     (stratified, random_state=42).
-
-Syarat: minimal 2 kelas (2 subfolder). Bila hanya 1 kelas yang
-ditemukan, script MENOLAK melatih dan menjelaskan alasannya —
-classifier tidak bisa belajar dari satu kelas saja.
-
-Jalankan:
-  python latih_dari_folder.py --data <folder_data>
-  python latih_dari_folder.py --data dataset_latih --out model_folder.pkl
-Keluaran: model .pkl + hasil_latih_folder.txt + ringkasan di terminal.
-"""
 import argparse
 import os
 import sys

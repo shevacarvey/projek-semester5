@@ -1,42 +1,3 @@
-"""
-API Endpoint Model Sistem Cerdas — Loker Paket Pintar
-=====================================================
-Mengintegrasikan model utama SVM (model_svm_resi.pkl, format dict
-{"model": pipeline, "kelas": [...]}) ke endpoint HTTP yang bisa
-diuji dengan request & response.
-
-Jalankan:
-    pip install flask
-    python api_prediksi.py
-    -> server di http://127.0.0.1:5000
-
-Endpoint:
-    GET  /         Info API + daftar endpoint (JSON)
-    GET  /health   Cek server & model siap (JSON)
-    POST /predict  Upload gambar -> prediksi ada_resi / tidak_ada_resi
-
-Contoh uji dengan curl (request -> response):
-    curl http://127.0.0.1:5000/health
-
-    curl -X POST -F "file=@contoh.jpg" http://127.0.0.1:5000/predict
-    -> {"prediksi": "ada_resi",
-        "kepercayaan": 0.93,
-        "probabilitas": {"ada_resi": 0.93, "tidak_ada_resi": 0.07},
-        "jumlah_fitur": 1812,
-        "waktu_proses_detik": 0.21}
-
-    # Boleh juga JSON base64:
-    curl -X POST -H "Content-Type: application/json" \\
-         -d '{"gambar_base64": "<isi base64>"}' \\
-         http://127.0.0.1:5000/predict
-
-PENTING: preprocessing + fitur di file ini IDENTIK dengan yang
-dipakai melatih (latih_dari_folder.py): RGB -> grayscale -> CLAHE
-(2.0, 8x8) -> Bilateral (9/75/75) -> resize 64x64 -> HOG (1.764)
-+ histogram RGB (48) = 1.812 angka. Kalau urutan ini beda, prediksi
-API akan beda dari hasil evaluasi, jadi JANGAN diubah sendiri-sendiri.
-"""
-
 import base64
 import io
 import os
@@ -126,7 +87,6 @@ def predict():
 
 
 if __name__ == "__main__":
-    # Di Mac, port 5000 sering dipakai AirPlay Receiver. Kalau bentrok:
-    #   PORT=5001 python api_prediksi.py   lalu pakai port 5001 di curl.
+    
     port = int(os.environ.get("PORT", "5000"))
     app.run(host="127.0.0.1", port=port, debug=False)
