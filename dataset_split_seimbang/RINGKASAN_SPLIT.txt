@@ -1,7 +1,0 @@
-Split seimbang dari dataset_latih (mode=balanced, seed=42)
-kelas | foto_unik | train | test | tidak_dipakai
-ada_resi | 255 | 159 | 40 | 56
-bukan_resi | 199 | 159 | 40 | 0
-tidak_ada_resi | 272 | 159 | 40 | 73
-TOTAL train 477, test 120, irisan grup train/test 0.
-Duplikat (putaran _r90/_r180/_r270, ' copy', byte-identik) tidak ikut ke keluaran.
