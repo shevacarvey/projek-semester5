@@ -1,0 +1,601 @@
+file,kelas,split,grup
+WhatsApp Image 2026-10-26 at 13.38.23.jpeg,ada_resi,test,ada_resi/whatsapp image 2026-10-26 at 13.38.23
+WhatsApp Image 2026-10-26 at 14.13.24.jpeg,ada_resi,test,ada_resi/whatsapp image 2026-10-26 at 14.13.24
+WhatsApp Image 2026-10-26 at 14.14.54 (1).jpeg,ada_resi,test,ada_resi/whatsapp image 2026-10-26 at 14.14.54 (1)
+WhatsApp Image 2026-10-26 at 14.14.54.jpeg,ada_resi,test,ada_resi/whatsapp image 2026-10-26 at 14.14.54
+WhatsApp Image 2026-10-26 at 17.51.35.jpeg,ada_resi,test,ada_resi/whatsapp image 2026-10-26 at 17.51.35
+WhatsApp Image 2026-10-29 at 22.45.11.jpeg,ada_resi,test,ada_resi/whatsapp image 2026-10-29 at 22.45.11
+dataset_resi (102).jpg,ada_resi,test,ada_resi/dataset_resi (102)
+dataset_resi (110).jpg,ada_resi,test,ada_resi/dataset_resi (110)
+dataset_resi (111).jpg,ada_resi,test,ada_resi/dataset_resi (111)
+dataset_resi (112).jpg,ada_resi,test,ada_resi/dataset_resi (112)
+dataset_resi (13).jpg,ada_resi,test,ada_resi/dataset_resi (13)
+dataset_resi (130).jpg,ada_resi,test,ada_resi/dataset_resi (130)
+dataset_resi (134).jpg,ada_resi,test,ada_resi/dataset_resi (134)
+dataset_resi (136).jpg,ada_resi,test,ada_resi/dataset_resi (136)
+dataset_resi (16).jpg,ada_resi,test,ada_resi/dataset_resi (16)
+dataset_resi (170).jpg,ada_resi,test,ada_resi/dataset_resi (170)
+dataset_resi (171).jpg,ada_resi,test,ada_resi/dataset_resi (171)
+dataset_resi (183).jpg,ada_resi,test,ada_resi/dataset_resi (183)
+dataset_resi (189).jpg,ada_resi,test,ada_resi/dataset_resi (189)
+dataset_resi (190).jpg,ada_resi,test,ada_resi/dataset_resi (190)
+dataset_resi (197).jpg,ada_resi,test,ada_resi/dataset_resi (197)
+dataset_resi (20).jpg,ada_resi,test,ada_resi/dataset_resi (20)
+dataset_resi (214).jpg,ada_resi,test,ada_resi/dataset_resi (214)
+dataset_resi (224).jpg,ada_resi,test,ada_resi/dataset_resi (224)
+dataset_resi (225).jpg,ada_resi,test,ada_resi/dataset_resi (225)
+dataset_resi (24).jpg,ada_resi,test,ada_resi/dataset_resi (24)
+dataset_resi (240).jpg,ada_resi,test,ada_resi/dataset_resi (240)
+dataset_resi (265).jpg,ada_resi,test,ada_resi/dataset_resi (265)
+dataset_resi (266).jpg,ada_resi,test,ada_resi/dataset_resi (266)
+dataset_resi (273).jpg,ada_resi,test,ada_resi/dataset_resi (273)
+dataset_resi (41).jpg,ada_resi,test,ada_resi/dataset_resi (41)
+dataset_resi (55).jpg,ada_resi,test,ada_resi/dataset_resi (55)
+dataset_resi (59).jpg,ada_resi,test,ada_resi/dataset_resi (59)
+dataset_resi (68).jpg,ada_resi,test,ada_resi/dataset_resi (68)
+dataset_resi (69).jpg,ada_resi,test,ada_resi/dataset_resi (69)
+dataset_resi (72).jpg,ada_resi,test,ada_resi/dataset_resi (72)
+dataset_resi (82).jpg,ada_resi,test,ada_resi/dataset_resi (82)
+dataset_resi (86).jpg,ada_resi,test,ada_resi/dataset_resi (86)
+dataset_resi (88).jpg,ada_resi,test,ada_resi/dataset_resi (88)
+dataset_resi (96).jpg,ada_resi,test,ada_resi/dataset_resi (96)
+WhatsApp Image 2026-10-26 at 07.47.52.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-26 at 07.47.52
+WhatsApp Image 2026-10-26 at 13.29.31 (1).jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-26 at 13.29.31 (1)
+WhatsApp Image 2026-10-26 at 13.29.31.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-26 at 13.29.31
+WhatsApp Image 2026-10-26 at 13.34.02.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-26 at 13.34.02
+WhatsApp Image 2026-10-26 at 13.37.41.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-26 at 13.37.41
+WhatsApp Image 2026-10-26 at 13.40.25.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-26 at 13.40.25
+WhatsApp Image 2026-10-26 at 13.40.27.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-26 at 13.40.27
+WhatsApp Image 2026-10-26 at 13.59.41.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-26 at 13.59.41
+WhatsApp Image 2026-10-26 at 14.14.52.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-26 at 14.14.52
+WhatsApp Image 2026-10-26 at 14.14.53.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-26 at 14.14.53
+WhatsApp Image 2026-10-26 at 15.28.01.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-26 at 15.28.01
+WhatsApp Image 2026-10-26 at 23.33.34.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-26 at 23.33.34
+WhatsApp Image 2026-10-29 at 19.36.27.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-29 at 19.36.27
+WhatsApp Image 2026-10-29 at 22.44.35.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-29 at 22.44.35
+WhatsApp Image 2026-10-29 at 22.44.43.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-29 at 22.44.43
+WhatsApp Image 2026-10-29 at 22.44.56.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-29 at 22.44.56
+WhatsApp Image 2026-10-29 at 22.45.22.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-29 at 22.45.22
+WhatsApp Image 2026-10-29 at 22.45.58.jpeg,ada_resi,train,ada_resi/whatsapp image 2026-10-29 at 22.45.58
+dataset_resi (100).jpg,ada_resi,train,ada_resi/dataset_resi (100)
+dataset_resi (103).jpg,ada_resi,train,ada_resi/dataset_resi (103)
+dataset_resi (104).jpg,ada_resi,train,ada_resi/dataset_resi (104)
+dataset_resi (105).jpg,ada_resi,train,ada_resi/dataset_resi (105)
+dataset_resi (109).jpg,ada_resi,train,ada_resi/dataset_resi (109)
+dataset_resi (113).jpg,ada_resi,train,ada_resi/dataset_resi (113)
+dataset_resi (114).jpg,ada_resi,train,ada_resi/dataset_resi (114)
+dataset_resi (115).jpg,ada_resi,train,ada_resi/dataset_resi (115)
+dataset_resi (116).jpg,ada_resi,train,ada_resi/dataset_resi (116)
+dataset_resi (117).jpg,ada_resi,train,ada_resi/dataset_resi (117)
+dataset_resi (118).jpg,ada_resi,train,ada_resi/dataset_resi (118)
+dataset_resi (119).jpg,ada_resi,train,ada_resi/dataset_resi (119)
+dataset_resi (12).jpg,ada_resi,train,ada_resi/dataset_resi (12)
+dataset_resi (120).jpg,ada_resi,train,ada_resi/dataset_resi (120)
+dataset_resi (124).jpg,ada_resi,train,ada_resi/dataset_resi (124)
+dataset_resi (126).jpg,ada_resi,train,ada_resi/dataset_resi (126)
+dataset_resi (128).jpg,ada_resi,train,ada_resi/dataset_resi (128)
+dataset_resi (129).jpg,ada_resi,train,ada_resi/dataset_resi (129)
+dataset_resi (131).jpg,ada_resi,train,ada_resi/dataset_resi (131)
+dataset_resi (132).jpg,ada_resi,train,ada_resi/dataset_resi (132)
+dataset_resi (135).jpg,ada_resi,train,ada_resi/dataset_resi (135)
+dataset_resi (139).jpg,ada_resi,train,ada_resi/dataset_resi (139)
+dataset_resi (14).jpg,ada_resi,train,ada_resi/dataset_resi (14)
+dataset_resi (142).jpg,ada_resi,train,ada_resi/dataset_resi (142)
+dataset_resi (143).jpg,ada_resi,train,ada_resi/dataset_resi (143)
+dataset_resi (15).jpg,ada_resi,train,ada_resi/dataset_resi (15)
+dataset_resi (150).jpg,ada_resi,train,ada_resi/dataset_resi (150)
+dataset_resi (161).jpg,ada_resi,train,ada_resi/dataset_resi (161)
+dataset_resi (169).jpg,ada_resi,train,ada_resi/dataset_resi (169)
+dataset_resi (17).jpg,ada_resi,train,ada_resi/dataset_resi (17)
+dataset_resi (172).jpg,ada_resi,train,ada_resi/dataset_resi (172)
+dataset_resi (173).jpg,ada_resi,train,ada_resi/dataset_resi (173)
+dataset_resi (174).jpg,ada_resi,train,ada_resi/dataset_resi (174)
+dataset_resi (175).jpg,ada_resi,train,ada_resi/dataset_resi (175)
+dataset_resi (176).jpg,ada_resi,train,ada_resi/dataset_resi (176)
+dataset_resi (177).jpg,ada_resi,train,ada_resi/dataset_resi (177)
+dataset_resi (178).jpg,ada_resi,train,ada_resi/dataset_resi (178)
+dataset_resi (179).jpg,ada_resi,train,ada_resi/dataset_resi (179)
+dataset_resi (182).jpg,ada_resi,train,ada_resi/dataset_resi (182)
+dataset_resi (185).jpg,ada_resi,train,ada_resi/dataset_resi (185)
+dataset_resi (186).jpg,ada_resi,train,ada_resi/dataset_resi (186)
+dataset_resi (187).jpg,ada_resi,train,ada_resi/dataset_resi (187)
+dataset_resi (188).jpg,ada_resi,train,ada_resi/dataset_resi (188)
+dataset_resi (2).jpg,ada_resi,train,ada_resi/dataset_resi (2)
+dataset_resi (21).jpg,ada_resi,train,ada_resi/dataset_resi (21)
+dataset_resi (213).jpg,ada_resi,train,ada_resi/dataset_resi (213)
+dataset_resi (215).jpg,ada_resi,train,ada_resi/dataset_resi (215)
+dataset_resi (216).jpg,ada_resi,train,ada_resi/dataset_resi (216)
+dataset_resi (219).jpg,ada_resi,train,ada_resi/dataset_resi (219)
+dataset_resi (22).jpg,ada_resi,train,ada_resi/dataset_resi (22)
+dataset_resi (220).jpg,ada_resi,train,ada_resi/dataset_resi (220)
+dataset_resi (221).jpg,ada_resi,train,ada_resi/dataset_resi (221)
+dataset_resi (222).jpg,ada_resi,train,ada_resi/dataset_resi (222)
+dataset_resi (226).jpg,ada_resi,train,ada_resi/dataset_resi (226)
+dataset_resi (227).jpg,ada_resi,train,ada_resi/dataset_resi (227)
+dataset_resi (228).jpg,ada_resi,train,ada_resi/dataset_resi (228)
+dataset_resi (229).jpg,ada_resi,train,ada_resi/dataset_resi (229)
+dataset_resi (23).jpg,ada_resi,train,ada_resi/dataset_resi (23)
+dataset_resi (230).jpg,ada_resi,train,ada_resi/dataset_resi (230)
+dataset_resi (231).jpg,ada_resi,train,ada_resi/dataset_resi (231)
+dataset_resi (232).jpg,ada_resi,train,ada_resi/dataset_resi (232)
+dataset_resi (233).jpg,ada_resi,train,ada_resi/dataset_resi (233)
+dataset_resi (234).jpg,ada_resi,train,ada_resi/dataset_resi (234)
+dataset_resi (235).jpg,ada_resi,train,ada_resi/dataset_resi (235)
+dataset_resi (236).jpg,ada_resi,train,ada_resi/dataset_resi (236)
+dataset_resi (238).jpg,ada_resi,train,ada_resi/dataset_resi (238)
+dataset_resi (239).jpg,ada_resi,train,ada_resi/dataset_resi (239)
+dataset_resi (241).jpg,ada_resi,train,ada_resi/dataset_resi (241)
+dataset_resi (242).jpg,ada_resi,train,ada_resi/dataset_resi (242)
+dataset_resi (243).jpg,ada_resi,train,ada_resi/dataset_resi (243)
+dataset_resi (244).jpg,ada_resi,train,ada_resi/dataset_resi (244)
+dataset_resi (245).jpg,ada_resi,train,ada_resi/dataset_resi (245)
+dataset_resi (247).jpg,ada_resi,train,ada_resi/dataset_resi (247)
+dataset_resi (248).jpg,ada_resi,train,ada_resi/dataset_resi (248)
+dataset_resi (249).jpg,ada_resi,train,ada_resi/dataset_resi (249)
+dataset_resi (250).jpg,ada_resi,train,ada_resi/dataset_resi (250)
+dataset_resi (251).jpg,ada_resi,train,ada_resi/dataset_resi (251)
+dataset_resi (252).jpg,ada_resi,train,ada_resi/dataset_resi (252)
+dataset_resi (253).jpg,ada_resi,train,ada_resi/dataset_resi (253)
+dataset_resi (254).jpg,ada_resi,train,ada_resi/dataset_resi (254)
+dataset_resi (255).jpg,ada_resi,train,ada_resi/dataset_resi (255)
+dataset_resi (258).jpg,ada_resi,train,ada_resi/dataset_resi (258)
+dataset_resi (259).jpg,ada_resi,train,ada_resi/dataset_resi (259)
+dataset_resi (260).jpg,ada_resi,train,ada_resi/dataset_resi (260)
+dataset_resi (261).jpg,ada_resi,train,ada_resi/dataset_resi (261)
+dataset_resi (264).jpg,ada_resi,train,ada_resi/dataset_resi (264)
+dataset_resi (267).jpg,ada_resi,train,ada_resi/dataset_resi (267)
+dataset_resi (268).jpg,ada_resi,train,ada_resi/dataset_resi (268)
+dataset_resi (269).jpg,ada_resi,train,ada_resi/dataset_resi (269)
+dataset_resi (270).jpg,ada_resi,train,ada_resi/dataset_resi (270)
+dataset_resi (271).jpg,ada_resi,train,ada_resi/dataset_resi (271)
+dataset_resi (274).jpg,ada_resi,train,ada_resi/dataset_resi (274)
+dataset_resi (275).jpeg,ada_resi,train,ada_resi/dataset_resi (275)
+dataset_resi (276).jpg,ada_resi,train,ada_resi/dataset_resi (276)
+dataset_resi (28).jpg,ada_resi,train,ada_resi/dataset_resi (28)
+dataset_resi (29).jpg,ada_resi,train,ada_resi/dataset_resi (29)
+dataset_resi (30).jpg,ada_resi,train,ada_resi/dataset_resi (30)
+dataset_resi (31).jpg,ada_resi,train,ada_resi/dataset_resi (31)
+dataset_resi (32).jpg,ada_resi,train,ada_resi/dataset_resi (32)
+dataset_resi (33).jpg,ada_resi,train,ada_resi/dataset_resi (33)
+dataset_resi (36).jpg,ada_resi,train,ada_resi/dataset_resi (36)
+dataset_resi (37).jpg,ada_resi,train,ada_resi/dataset_resi (37)
+dataset_resi (38).jpg,ada_resi,train,ada_resi/dataset_resi (38)
+dataset_resi (4).jpg,ada_resi,train,ada_resi/dataset_resi (4)
+dataset_resi (40).jpg,ada_resi,train,ada_resi/dataset_resi (40)
+dataset_resi (42).jpg,ada_resi,train,ada_resi/dataset_resi (42)
+dataset_resi (45).jpg,ada_resi,train,ada_resi/dataset_resi (45)
+dataset_resi (46).jpg,ada_resi,train,ada_resi/dataset_resi (46)
+dataset_resi (47).jpg,ada_resi,train,ada_resi/dataset_resi (47)
+dataset_resi (48).jpg,ada_resi,train,ada_resi/dataset_resi (48)
+dataset_resi (51).jpg,ada_resi,train,ada_resi/dataset_resi (51)
+dataset_resi (52).jpg,ada_resi,train,ada_resi/dataset_resi (52)
+dataset_resi (53).jpg,ada_resi,train,ada_resi/dataset_resi (53)
+dataset_resi (54).jpg,ada_resi,train,ada_resi/dataset_resi (54)
+dataset_resi (56).jpg,ada_resi,train,ada_resi/dataset_resi (56)
+dataset_resi (57).jpg,ada_resi,train,ada_resi/dataset_resi (57)
+dataset_resi (58).jpg,ada_resi,train,ada_resi/dataset_resi (58)
+dataset_resi (60).jpg,ada_resi,train,ada_resi/dataset_resi (60)
+dataset_resi (63).jpg,ada_resi,train,ada_resi/dataset_resi (63)
+dataset_resi (64).jpg,ada_resi,train,ada_resi/dataset_resi (64)
+dataset_resi (65).jpg,ada_resi,train,ada_resi/dataset_resi (65)
+dataset_resi (66).jpg,ada_resi,train,ada_resi/dataset_resi (66)
+dataset_resi (67).jpg,ada_resi,train,ada_resi/dataset_resi (67)
+dataset_resi (70).jpg,ada_resi,train,ada_resi/dataset_resi (70)
+dataset_resi (71).jpg,ada_resi,train,ada_resi/dataset_resi (71)
+dataset_resi (73).jpg,ada_resi,train,ada_resi/dataset_resi (73)
+dataset_resi (75).jpg,ada_resi,train,ada_resi/dataset_resi (75)
+dataset_resi (76).jpg,ada_resi,train,ada_resi/dataset_resi (76)
+dataset_resi (77).jpg,ada_resi,train,ada_resi/dataset_resi (77)
+dataset_resi (79).jpg,ada_resi,train,ada_resi/dataset_resi (79)
+dataset_resi (8).jpg,ada_resi,train,ada_resi/dataset_resi (8)
+dataset_resi (80).jpg,ada_resi,train,ada_resi/dataset_resi (80)
+dataset_resi (81).jpg,ada_resi,train,ada_resi/dataset_resi (81)
+dataset_resi (84).jpg,ada_resi,train,ada_resi/dataset_resi (84)
+dataset_resi (85).jpg,ada_resi,train,ada_resi/dataset_resi (85)
+dataset_resi (87).jpg,ada_resi,train,ada_resi/dataset_resi (87)
+dataset_resi (90).jpg,ada_resi,train,ada_resi/dataset_resi (90)
+dataset_resi (91).jpg,ada_resi,train,ada_resi/dataset_resi (91)
+dataset_resi (93).jpg,ada_resi,train,ada_resi/dataset_resi (93)
+dataset_resi (94).jpg,ada_resi,train,ada_resi/dataset_resi (94)
+dataset_resi (97).jpg,ada_resi,train,ada_resi/dataset_resi (97)
+dataset_resi (98).jpg,ada_resi,train,ada_resi/dataset_resi (98)
+1 (r180).jpeg,bukan_resi,test,bukan_resi/1 (r180)
+11 (r90).jpg,bukan_resi,test,bukan_resi/11 (r90)
+11.jpg,bukan_resi,test,bukan_resi/11
+13 (r270).jpeg,bukan_resi,test,bukan_resi/13 (r270)
+13 (r90).jpeg,bukan_resi,test,bukan_resi/13 (r90)
+14 - Copy.jpg,bukan_resi,test,bukan_resi/14 -
+14.jpg,bukan_resi,test,bukan_resi/14
+19.jpg,bukan_resi,test,bukan_resi/19
+25 (r180).jpg,bukan_resi,test,bukan_resi/25 (r180)
+26 (r270).jpg,bukan_resi,test,bukan_resi/26 (r270)
+26 (r90).jpg,bukan_resi,test,bukan_resi/26 (r90)
+26.jpg,bukan_resi,test,bukan_resi/26
+27 (r270).jpg,bukan_resi,test,bukan_resi/27 (r270)
+27.jpg,bukan_resi,test,bukan_resi/27
+28 (r180).jpg,bukan_resi,test,bukan_resi/28 (r180)
+3 (r180).jpg,bukan_resi,test,bukan_resi/3 (r180)
+33.jpg,bukan_resi,test,bukan_resi/33
+34 (r180).jpg,bukan_resi,test,bukan_resi/34 (r180)
+34 (r90).jpg,bukan_resi,test,bukan_resi/34 (r90)
+39 (r270).jpg,bukan_resi,test,bukan_resi/39 (r270)
+40 (r180).jpg,bukan_resi,test,bukan_resi/40 (r180)
+44 - Copy.jpg,bukan_resi,test,bukan_resi/44 -
+45 (r270).jpg,bukan_resi,test,bukan_resi/45 (r270)
+48 (r270).jpg,bukan_resi,test,bukan_resi/48 (r270)
+51 (r180).jpg,bukan_resi,test,bukan_resi/51 (r180)
+51.jpg,bukan_resi,test,bukan_resi/51
+54 (r180).jpg,bukan_resi,test,bukan_resi/54 (r180)
+55.jpg,bukan_resi,test,bukan_resi/55
+58.jpg,bukan_resi,test,bukan_resi/58
+62.jpg,bukan_resi,test,bukan_resi/62
+66.jpg,bukan_resi,test,bukan_resi/66
+68.jpg,bukan_resi,test,bukan_resi/68
+69.jpg,bukan_resi,test,bukan_resi/69
+72 (r270).jpg,bukan_resi,test,bukan_resi/72 (r270)
+72.jpg,bukan_resi,test,bukan_resi/72
+74.jpg,bukan_resi,test,bukan_resi/74
+75 (r90).jpg,bukan_resi,test,bukan_resi/75 (r90)
+78.jpg,bukan_resi,test,bukan_resi/78
+9.jpg,bukan_resi,test,bukan_resi/9
+ef3ij7pueaehxud-360caf58ff8b40e52475bed0e507b8a4.jpg.jpeg,bukan_resi,test,bukan_resi/ef3ij7pueaehxud-360caf58ff8b40e52475bed0e507b8a4.jpg
+1 (r270).jpeg,bukan_resi,train,bukan_resi/1 (r270)
+1 (r90).jpeg,bukan_resi,train,bukan_resi/1 (r90)
+1.jpeg,bukan_resi,train,bukan_resi/1
+10.jpg,bukan_resi,train,bukan_resi/10
+11 (r180).jpg,bukan_resi,train,bukan_resi/11 (r180)
+11 (r270).jpg,bukan_resi,train,bukan_resi/11 (r270)
+12 (r180).jpg,bukan_resi,train,bukan_resi/12 (r180)
+12 (r270).jpg,bukan_resi,train,bukan_resi/12 (r270)
+12 (r90).jpg,bukan_resi,train,bukan_resi/12 (r90)
+12.jpg,bukan_resi,train,bukan_resi/12
+13 (r180).jpeg,bukan_resi,train,bukan_resi/13 (r180)
+13.jpeg,bukan_resi,train,bukan_resi/13
+15 (r90).jpeg,bukan_resi,train,bukan_resi/15 (r90)
+15.jpeg,bukan_resi,train,bukan_resi/15
+16 (r180).jpeg,bukan_resi,train,bukan_resi/16 (r180)
+16 (r270).jpeg,bukan_resi,train,bukan_resi/16 (r270)
+16 (r90).jpeg,bukan_resi,train,bukan_resi/16 (r90)
+16.jpeg,bukan_resi,train,bukan_resi/16
+17 (r180).jpg,bukan_resi,train,bukan_resi/17 (r180)
+17 (r270).jpg,bukan_resi,train,bukan_resi/17 (r270)
+17 (r90).jpg,bukan_resi,train,bukan_resi/17 (r90)
+17.jpg,bukan_resi,train,bukan_resi/17
+18.jpg,bukan_resi,train,bukan_resi/18
+19 (r180).jpg,bukan_resi,train,bukan_resi/19 (r180)
+19 (r270).jpg,bukan_resi,train,bukan_resi/19 (r270)
+19 (r90).jpg,bukan_resi,train,bukan_resi/19 (r90)
+2 - Copy.jpg,bukan_resi,train,bukan_resi/2 -
+2.jpg,bukan_resi,train,bukan_resi/2
+20 - Copy.jpg,bukan_resi,train,bukan_resi/20 -
+20.jpg,bukan_resi,train,bukan_resi/20
+22 (r180).jpg,bukan_resi,train,bukan_resi/22 (r180)
+22 (r270).jpg,bukan_resi,train,bukan_resi/22 (r270)
+22 (r90).jpg,bukan_resi,train,bukan_resi/22 (r90)
+22.jpg,bukan_resi,train,bukan_resi/22
+23 (r180).jpg,bukan_resi,train,bukan_resi/23 (r180)
+23 (r270).jpg,bukan_resi,train,bukan_resi/23 (r270)
+23 (r90).jpg,bukan_resi,train,bukan_resi/23 (r90)
+23.jpg,bukan_resi,train,bukan_resi/23
+24 (r180).jpg,bukan_resi,train,bukan_resi/24 (r180)
+24 (r270).jpg,bukan_resi,train,bukan_resi/24 (r270)
+24 (r90).jpg,bukan_resi,train,bukan_resi/24 (r90)
+24.jpg,bukan_resi,train,bukan_resi/24
+25 (r270).jpg,bukan_resi,train,bukan_resi/25 (r270)
+25 (r90).jpg,bukan_resi,train,bukan_resi/25 (r90)
+25.jpg,bukan_resi,train,bukan_resi/25
+26 (r180).jpg,bukan_resi,train,bukan_resi/26 (r180)
+27 (r180).jpg,bukan_resi,train,bukan_resi/27 (r180)
+27 (r90).jpg,bukan_resi,train,bukan_resi/27 (r90)
+28 (r270).jpg,bukan_resi,train,bukan_resi/28 (r270)
+28 (r90).jpg,bukan_resi,train,bukan_resi/28 (r90)
+28.jpg,bukan_resi,train,bukan_resi/28
+29 (r180).jpg,bukan_resi,train,bukan_resi/29 (r180)
+29 (r270).jpg,bukan_resi,train,bukan_resi/29 (r270)
+29 (r90).jpg,bukan_resi,train,bukan_resi/29 (r90)
+29.jpg,bukan_resi,train,bukan_resi/29
+3 (r270).jpg,bukan_resi,train,bukan_resi/3 (r270)
+3 (r90).jpg,bukan_resi,train,bukan_resi/3 (r90)
+3.jpg,bukan_resi,train,bukan_resi/3
+31.jpg,bukan_resi,train,bukan_resi/31
+32 (r180).jpg,bukan_resi,train,bukan_resi/32 (r180)
+32 (r270).jpg,bukan_resi,train,bukan_resi/32 (r270)
+32 (r90).jpg,bukan_resi,train,bukan_resi/32 (r90)
+32.jpg,bukan_resi,train,bukan_resi/32
+33 (r180).jpg,bukan_resi,train,bukan_resi/33 (r180)
+33 (r270).jpg,bukan_resi,train,bukan_resi/33 (r270)
+33 (r90).jpg,bukan_resi,train,bukan_resi/33 (r90)
+34 (r270).jpg,bukan_resi,train,bukan_resi/34 (r270)
+34.jpg,bukan_resi,train,bukan_resi/34
+35 (r180).jpg,bukan_resi,train,bukan_resi/35 (r180)
+35 (r270).jpg,bukan_resi,train,bukan_resi/35 (r270)
+35 - Copy.jpg,bukan_resi,train,bukan_resi/35 -
+35.jpg,bukan_resi,train,bukan_resi/35
+37.jpg,bukan_resi,train,bukan_resi/37
+38.jpg,bukan_resi,train,bukan_resi/38
+39 (r180).jpg,bukan_resi,train,bukan_resi/39 (r180)
+39 (r90).jpg,bukan_resi,train,bukan_resi/39 (r90)
+39.jpg,bukan_resi,train,bukan_resi/39
+4 (r180).jpg,bukan_resi,train,bukan_resi/4 (r180)
+4 (r270).jpg,bukan_resi,train,bukan_resi/4 (r270)
+4 (r90).jpg,bukan_resi,train,bukan_resi/4 (r90)
+4.jpg,bukan_resi,train,bukan_resi/4
+40 (r270).jpg,bukan_resi,train,bukan_resi/40 (r270)
+40 (r90).jpg,bukan_resi,train,bukan_resi/40 (r90)
+40.jpg,bukan_resi,train,bukan_resi/40
+41.jpg,bukan_resi,train,bukan_resi/41
+42 (r180).jpg,bukan_resi,train,bukan_resi/42 (r180)
+42 (r270).jpg,bukan_resi,train,bukan_resi/42 (r270)
+42 (r90).jpg,bukan_resi,train,bukan_resi/42 (r90)
+42.jpg,bukan_resi,train,bukan_resi/42
+43.jpg,bukan_resi,train,bukan_resi/43
+44.jpg,bukan_resi,train,bukan_resi/44
+45 (r180).jpg,bukan_resi,train,bukan_resi/45 (r180)
+45 (r90).jpg,bukan_resi,train,bukan_resi/45 (r90)
+45.jpg,bukan_resi,train,bukan_resi/45
+46.jpg,bukan_resi,train,bukan_resi/46
+47 (r180).jpg,bukan_resi,train,bukan_resi/47 (r180)
+47 (r270).jpg,bukan_resi,train,bukan_resi/47 (r270)
+47 (r90).jpg,bukan_resi,train,bukan_resi/47 (r90)
+47.jpg,bukan_resi,train,bukan_resi/47
+48 (r180).jpg,bukan_resi,train,bukan_resi/48 (r180)
+48 (r90).jpg,bukan_resi,train,bukan_resi/48 (r90)
+48.jpg,bukan_resi,train,bukan_resi/48
+49 (r180).jpg,bukan_resi,train,bukan_resi/49 (r180)
+49 (r270).jpg,bukan_resi,train,bukan_resi/49 (r270)
+49 (r90).jpg,bukan_resi,train,bukan_resi/49 (r90)
+49.jpg,bukan_resi,train,bukan_resi/49
+5.jpg,bukan_resi,train,bukan_resi/5
+51 (r270).jpg,bukan_resi,train,bukan_resi/51 (r270)
+51 (r90).jpg,bukan_resi,train,bukan_resi/51 (r90)
+52.jpg,bukan_resi,train,bukan_resi/52
+53.jpg,bukan_resi,train,bukan_resi/53
+54 (r270).jpg,bukan_resi,train,bukan_resi/54 (r270)
+54 (r90).jpg,bukan_resi,train,bukan_resi/54 (r90)
+54.jpg,bukan_resi,train,bukan_resi/54
+56 (r180).jpg,bukan_resi,train,bukan_resi/56 (r180)
+56 (r270).jpg,bukan_resi,train,bukan_resi/56 (r270)
+56 (r90).jpg,bukan_resi,train,bukan_resi/56 (r90)
+56.jpg,bukan_resi,train,bukan_resi/56
+57 (r180).jpg,bukan_resi,train,bukan_resi/57 (r180)
+57 (r270).jpg,bukan_resi,train,bukan_resi/57 (r270)
+57 (r90).jpg,bukan_resi,train,bukan_resi/57 (r90)
+57 - Copy.jpg,bukan_resi,train,bukan_resi/57 -
+58 (r180).jpg,bukan_resi,train,bukan_resi/58 (r180)
+58 (r270).jpg,bukan_resi,train,bukan_resi/58 (r270)
+58 (r90).jpg,bukan_resi,train,bukan_resi/58 (r90)
+59.jpg,bukan_resi,train,bukan_resi/59
+6 (r180).jpg,bukan_resi,train,bukan_resi/6 (r180)
+6 (r270).jpg,bukan_resi,train,bukan_resi/6 (r270)
+6 (r90).jpg,bukan_resi,train,bukan_resi/6 (r90)
+6.jpg,bukan_resi,train,bukan_resi/6
+60.jpg,bukan_resi,train,bukan_resi/60
+61.jpg,bukan_resi,train,bukan_resi/61
+62 - Copy.jpg,bukan_resi,train,bukan_resi/62 -
+63.jpg,bukan_resi,train,bukan_resi/63
+64.jpg,bukan_resi,train,bukan_resi/64
+65.jpg,bukan_resi,train,bukan_resi/65
+66 (r180).jpg,bukan_resi,train,bukan_resi/66 (r180)
+66 (r270).jpg,bukan_resi,train,bukan_resi/66 (r270)
+66 (r90).jpg,bukan_resi,train,bukan_resi/66 (r90)
+67.jpg,bukan_resi,train,bukan_resi/67
+7.jpg,bukan_resi,train,bukan_resi/7
+70.jpg,bukan_resi,train,bukan_resi/70
+71.jpg,bukan_resi,train,bukan_resi/71
+72 (r180).jpg,bukan_resi,train,bukan_resi/72 (r180)
+72 (r90).jpg,bukan_resi,train,bukan_resi/72 (r90)
+73 - Copy.jpg,bukan_resi,train,bukan_resi/73 -
+73.jpg,bukan_resi,train,bukan_resi/73
+75 (r180).jpg,bukan_resi,train,bukan_resi/75 (r180)
+75 (r270).jpg,bukan_resi,train,bukan_resi/75 (r270)
+75.jpg,bukan_resi,train,bukan_resi/75
+76 - Copy.jpg,bukan_resi,train,bukan_resi/76 -
+76.jpg,bukan_resi,train,bukan_resi/76
+77 (r180).jpg,bukan_resi,train,bukan_resi/77 (r180)
+77 (r270).jpg,bukan_resi,train,bukan_resi/77 (r270)
+77 (r90).jpg,bukan_resi,train,bukan_resi/77 (r90)
+77.jpg,bukan_resi,train,bukan_resi/77
+8.jpg,bukan_resi,train,bukan_resi/8
+9 (r180).jpg,bukan_resi,train,bukan_resi/9 (r180)
+9 (r270).jpg,bukan_resi,train,bukan_resi/9 (r270)
+9 (r90).jpg,bukan_resi,train,bukan_resi/9 (r90)
+10.jpg,tidak_ada_resi,test,tidak_ada_resi/10
+101.jpg,tidak_ada_resi,test,tidak_ada_resi/101
+111.jpg,tidak_ada_resi,test,tidak_ada_resi/111
+112.jpg,tidak_ada_resi,test,tidak_ada_resi/112
+113.jpg,tidak_ada_resi,test,tidak_ada_resi/113
+117.jpg,tidak_ada_resi,test,tidak_ada_resi/117
+122.jpg,tidak_ada_resi,test,tidak_ada_resi/122
+128.jpg,tidak_ada_resi,test,tidak_ada_resi/128
+132.jpeg,tidak_ada_resi,test,tidak_ada_resi/132
+136.jpg,tidak_ada_resi,test,tidak_ada_resi/136
+137.jpg,tidak_ada_resi,test,tidak_ada_resi/137
+141.jpeg,tidak_ada_resi,test,tidak_ada_resi/141
+145.jpg,tidak_ada_resi,test,tidak_ada_resi/145
+148.jpg,tidak_ada_resi,test,tidak_ada_resi/148
+162.jpg,tidak_ada_resi,test,tidak_ada_resi/162
+174.png,tidak_ada_resi,test,tidak_ada_resi/174
+176.jpg,tidak_ada_resi,test,tidak_ada_resi/176
+180.jpg,tidak_ada_resi,test,tidak_ada_resi/180
+184.jpg,tidak_ada_resi,test,tidak_ada_resi/184
+193.jpg,tidak_ada_resi,test,tidak_ada_resi/193
+20.jpg,tidak_ada_resi,test,tidak_ada_resi/20
+208.jpg,tidak_ada_resi,test,tidak_ada_resi/208
+21.jpg,tidak_ada_resi,test,tidak_ada_resi/21
+210.jpg,tidak_ada_resi,test,tidak_ada_resi/210
+228.jpg,tidak_ada_resi,test,tidak_ada_resi/228
+229.jpg,tidak_ada_resi,test,tidak_ada_resi/229
+23.jpg,tidak_ada_resi,test,tidak_ada_resi/23
+234.jpg,tidak_ada_resi,test,tidak_ada_resi/234
+249.jpg,tidak_ada_resi,test,tidak_ada_resi/249
+256.jpg,tidak_ada_resi,test,tidak_ada_resi/256
+271.jpg,tidak_ada_resi,test,tidak_ada_resi/271
+273.jpg,tidak_ada_resi,test,tidak_ada_resi/273
+29.jpg,tidak_ada_resi,test,tidak_ada_resi/29
+36.jpg,tidak_ada_resi,test,tidak_ada_resi/36
+50.jpg,tidak_ada_resi,test,tidak_ada_resi/50
+52.jpg,tidak_ada_resi,test,tidak_ada_resi/52
+57.jpg,tidak_ada_resi,test,tidak_ada_resi/57
+68.jpg,tidak_ada_resi,test,tidak_ada_resi/68
+73.jpg,tidak_ada_resi,test,tidak_ada_resi/73
+80.jpg,tidak_ada_resi,test,tidak_ada_resi/80
+100.jpg,tidak_ada_resi,train,tidak_ada_resi/100
+102.jpg,tidak_ada_resi,train,tidak_ada_resi/102
+103.jpg,tidak_ada_resi,train,tidak_ada_resi/103
+104.jpg,tidak_ada_resi,train,tidak_ada_resi/104
+106.jpg,tidak_ada_resi,train,tidak_ada_resi/106
+108.jpg,tidak_ada_resi,train,tidak_ada_resi/108
+110.jpg,tidak_ada_resi,train,tidak_ada_resi/110
+115.jpg,tidak_ada_resi,train,tidak_ada_resi/115
+118.jpg,tidak_ada_resi,train,tidak_ada_resi/118
+119.jpg,tidak_ada_resi,train,tidak_ada_resi/119
+12.jpg,tidak_ada_resi,train,tidak_ada_resi/12
+120.jpg,tidak_ada_resi,train,tidak_ada_resi/120
+121.jpg,tidak_ada_resi,train,tidak_ada_resi/121
+124.jpg,tidak_ada_resi,train,tidak_ada_resi/124
+126.jpg,tidak_ada_resi,train,tidak_ada_resi/126
+127.jpg,tidak_ada_resi,train,tidak_ada_resi/127
+129.jpg,tidak_ada_resi,train,tidak_ada_resi/129
+13.jpg,tidak_ada_resi,train,tidak_ada_resi/13
+130.jpg,tidak_ada_resi,train,tidak_ada_resi/130
+131.jpg,tidak_ada_resi,train,tidak_ada_resi/131
+133.jpg,tidak_ada_resi,train,tidak_ada_resi/133
+134.jpg,tidak_ada_resi,train,tidak_ada_resi/134
+135.png,tidak_ada_resi,train,tidak_ada_resi/135
+138.jpeg,tidak_ada_resi,train,tidak_ada_resi/138
+139.jpeg,tidak_ada_resi,train,tidak_ada_resi/139
+140.jpg,tidak_ada_resi,train,tidak_ada_resi/140
+146.jpg,tidak_ada_resi,train,tidak_ada_resi/146
+147.jpg,tidak_ada_resi,train,tidak_ada_resi/147
+15.jpg,tidak_ada_resi,train,tidak_ada_resi/15
+150.jpg,tidak_ada_resi,train,tidak_ada_resi/150
+151.jpg,tidak_ada_resi,train,tidak_ada_resi/151
+152.jpg,tidak_ada_resi,train,tidak_ada_resi/152
+153.jpg,tidak_ada_resi,train,tidak_ada_resi/153
+154.jpg,tidak_ada_resi,train,tidak_ada_resi/154
+155.jpg,tidak_ada_resi,train,tidak_ada_resi/155
+156.jpg,tidak_ada_resi,train,tidak_ada_resi/156
+157.jpg,tidak_ada_resi,train,tidak_ada_resi/157
+160.jpg,tidak_ada_resi,train,tidak_ada_resi/160
+161.jpg,tidak_ada_resi,train,tidak_ada_resi/161
+164.jpg,tidak_ada_resi,train,tidak_ada_resi/164
+165.jpg,tidak_ada_resi,train,tidak_ada_resi/165
+166.jpg,tidak_ada_resi,train,tidak_ada_resi/166
+167.jpg,tidak_ada_resi,train,tidak_ada_resi/167
+168.jpg,tidak_ada_resi,train,tidak_ada_resi/168
+169.jpg,tidak_ada_resi,train,tidak_ada_resi/169
+17.jpg,tidak_ada_resi,train,tidak_ada_resi/17
+170.jpg,tidak_ada_resi,train,tidak_ada_resi/170
+173.jpg,tidak_ada_resi,train,tidak_ada_resi/173
+177.jpeg,tidak_ada_resi,train,tidak_ada_resi/177
+178.jpeg,tidak_ada_resi,train,tidak_ada_resi/178
+181.jpg,tidak_ada_resi,train,tidak_ada_resi/181
+182.jpg,tidak_ada_resi,train,tidak_ada_resi/182
+185.jpg,tidak_ada_resi,train,tidak_ada_resi/185
+186.jpg,tidak_ada_resi,train,tidak_ada_resi/186
+187.jpg,tidak_ada_resi,train,tidak_ada_resi/187
+189.jpg,tidak_ada_resi,train,tidak_ada_resi/189
+19.jpg,tidak_ada_resi,train,tidak_ada_resi/19
+190.jpg,tidak_ada_resi,train,tidak_ada_resi/190
+192.jpg,tidak_ada_resi,train,tidak_ada_resi/192
+194.jpg,tidak_ada_resi,train,tidak_ada_resi/194
+195.jpg,tidak_ada_resi,train,tidak_ada_resi/195
+196.jpg,tidak_ada_resi,train,tidak_ada_resi/196
+197.jpg,tidak_ada_resi,train,tidak_ada_resi/197
+198.jpg,tidak_ada_resi,train,tidak_ada_resi/198
+199.jpg,tidak_ada_resi,train,tidak_ada_resi/199
+202.png,tidak_ada_resi,train,tidak_ada_resi/202
+204.jpg,tidak_ada_resi,train,tidak_ada_resi/204
+205.jpg,tidak_ada_resi,train,tidak_ada_resi/205
+206.jpg,tidak_ada_resi,train,tidak_ada_resi/206
+207.jpg,tidak_ada_resi,train,tidak_ada_resi/207
+209.png,tidak_ada_resi,train,tidak_ada_resi/209
+211.jpg,tidak_ada_resi,train,tidak_ada_resi/211
+212.jpg,tidak_ada_resi,train,tidak_ada_resi/212
+214.jpg,tidak_ada_resi,train,tidak_ada_resi/214
+215.jpg,tidak_ada_resi,train,tidak_ada_resi/215
+217.jpg,tidak_ada_resi,train,tidak_ada_resi/217
+218.jpg,tidak_ada_resi,train,tidak_ada_resi/218
+22.jpg,tidak_ada_resi,train,tidak_ada_resi/22
+220.jpg,tidak_ada_resi,train,tidak_ada_resi/220
+223.jpg,tidak_ada_resi,train,tidak_ada_resi/223
+224.jpg,tidak_ada_resi,train,tidak_ada_resi/224
+225.jpg,tidak_ada_resi,train,tidak_ada_resi/225
+226.jpg,tidak_ada_resi,train,tidak_ada_resi/226
+227.jpeg,tidak_ada_resi,train,tidak_ada_resi/227
+230.jpeg,tidak_ada_resi,train,tidak_ada_resi/230
+233.jpg,tidak_ada_resi,train,tidak_ada_resi/233
+235.jpg,tidak_ada_resi,train,tidak_ada_resi/235
+237.jpg,tidak_ada_resi,train,tidak_ada_resi/237
+238.jpg,tidak_ada_resi,train,tidak_ada_resi/238
+240.jpg,tidak_ada_resi,train,tidak_ada_resi/240
+241.jpg,tidak_ada_resi,train,tidak_ada_resi/241
+242.jpg,tidak_ada_resi,train,tidak_ada_resi/242
+243.jpg,tidak_ada_resi,train,tidak_ada_resi/243
+244.png,tidak_ada_resi,train,tidak_ada_resi/244
+245.jpg,tidak_ada_resi,train,tidak_ada_resi/245
+246.jpg,tidak_ada_resi,train,tidak_ada_resi/246
+248.jpg,tidak_ada_resi,train,tidak_ada_resi/248
+25.jpg,tidak_ada_resi,train,tidak_ada_resi/25
+251.jpg,tidak_ada_resi,train,tidak_ada_resi/251
+254.jpg,tidak_ada_resi,train,tidak_ada_resi/254
+258.jpg,tidak_ada_resi,train,tidak_ada_resi/258
+259.jpg,tidak_ada_resi,train,tidak_ada_resi/259
+26.jpg,tidak_ada_resi,train,tidak_ada_resi/26
+261.jpg,tidak_ada_resi,train,tidak_ada_resi/261
+263.jpg,tidak_ada_resi,train,tidak_ada_resi/263
+264.jpg,tidak_ada_resi,train,tidak_ada_resi/264
+266.jpg,tidak_ada_resi,train,tidak_ada_resi/266
+268.jpg,tidak_ada_resi,train,tidak_ada_resi/268
+270.jpg,tidak_ada_resi,train,tidak_ada_resi/270
+272.jpg,tidak_ada_resi,train,tidak_ada_resi/272
+274.jpg,tidak_ada_resi,train,tidak_ada_resi/274
+30.jpg,tidak_ada_resi,train,tidak_ada_resi/30
+31.jpg,tidak_ada_resi,train,tidak_ada_resi/31
+32.jpg,tidak_ada_resi,train,tidak_ada_resi/32
+34.jpg,tidak_ada_resi,train,tidak_ada_resi/34
+35.jpg,tidak_ada_resi,train,tidak_ada_resi/35
+37.jpg,tidak_ada_resi,train,tidak_ada_resi/37
+39.jpg,tidak_ada_resi,train,tidak_ada_resi/39
+4.jpg,tidak_ada_resi,train,tidak_ada_resi/4
+40.jpg,tidak_ada_resi,train,tidak_ada_resi/40
+42.jpg,tidak_ada_resi,train,tidak_ada_resi/42
+43.jpg,tidak_ada_resi,train,tidak_ada_resi/43
+44.jpg,tidak_ada_resi,train,tidak_ada_resi/44
+45.jpg,tidak_ada_resi,train,tidak_ada_resi/45
+47.jpg,tidak_ada_resi,train,tidak_ada_resi/47
+48.jpg,tidak_ada_resi,train,tidak_ada_resi/48
+49.jpg,tidak_ada_resi,train,tidak_ada_resi/49
+5.jpg,tidak_ada_resi,train,tidak_ada_resi/5
+53.jpg,tidak_ada_resi,train,tidak_ada_resi/53
+55.jpg,tidak_ada_resi,train,tidak_ada_resi/55
+58.jpg,tidak_ada_resi,train,tidak_ada_resi/58
+59.jpg,tidak_ada_resi,train,tidak_ada_resi/59
+6.jpg,tidak_ada_resi,train,tidak_ada_resi/6
+60.jpg,tidak_ada_resi,train,tidak_ada_resi/60
+61.jpg,tidak_ada_resi,train,tidak_ada_resi/61
+62.jpg,tidak_ada_resi,train,tidak_ada_resi/62
+63.jpg,tidak_ada_resi,train,tidak_ada_resi/63
+65.jpg,tidak_ada_resi,train,tidak_ada_resi/65
+66.jpg,tidak_ada_resi,train,tidak_ada_resi/66
+7.jpg,tidak_ada_resi,train,tidak_ada_resi/7
+71.jpg,tidak_ada_resi,train,tidak_ada_resi/71
+72.jpg,tidak_ada_resi,train,tidak_ada_resi/72
+74.jpg,tidak_ada_resi,train,tidak_ada_resi/74
+76.jpg,tidak_ada_resi,train,tidak_ada_resi/76
+81.jpg,tidak_ada_resi,train,tidak_ada_resi/81
+82.jpg,tidak_ada_resi,train,tidak_ada_resi/82
+83.jpg,tidak_ada_resi,train,tidak_ada_resi/83
+84.jpg,tidak_ada_resi,train,tidak_ada_resi/84
+86.jpg,tidak_ada_resi,train,tidak_ada_resi/86
+87.jpg,tidak_ada_resi,train,tidak_ada_resi/87
+9.jpg,tidak_ada_resi,train,tidak_ada_resi/9
+90.jpg,tidak_ada_resi,train,tidak_ada_resi/90
+91.jpg,tidak_ada_resi,train,tidak_ada_resi/91
+92.jpg,tidak_ada_resi,train,tidak_ada_resi/92
+93.jpg,tidak_ada_resi,train,tidak_ada_resi/93
+94.jpg,tidak_ada_resi,train,tidak_ada_resi/94
+95.jpg,tidak_ada_resi,train,tidak_ada_resi/95
+96.jpg,tidak_ada_resi,train,tidak_ada_resi/96
+97.jpg,tidak_ada_resi,train,tidak_ada_resi/97
+98.jpg,tidak_ada_resi,train,tidak_ada_resi/98

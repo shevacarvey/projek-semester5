@@ -1,0 +1,9 @@
+algoritma,akurasi_latih,akurasi_uji,cv5_train
+SVM RBF C=5,0.998,0.833,0.812
+Random Forest 200,0.998,0.817,0.792
+Deep Learning (MLP),0.998,0.775,0.781
+SVM Linear C=1,0.998,0.758,0.752
+Logistic Regression,0.998,0.758,0.762
+GaussianNB,0.792,0.750,0.735
+Decision Tree d=4,0.829,0.633,0.581
+kNN k=5,0.733,0.608,0.615

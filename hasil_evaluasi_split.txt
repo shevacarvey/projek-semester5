@@ -1,0 +1,34 @@
+Evaluasi dari: dataset_seimbang_200 dibagi internal seimbang 160/40 per kelas, seed 42
+Kelas: ['ada_resi', 'bukan_resi', 'tidak_ada_resi'] | fitur: 1812 angka/foto
+
+BAGIAN 1 — SVM RBF C=5 (model utama)
+akurasi latih 0.998 | akurasi uji 0.833 | CV5-train 0.812
+classification report (test):
+                precision    recall  f1-score   support
+
+      ada_resi      0.917     0.825     0.868        40
+    bukan_resi      0.773     0.850     0.810        40
+tidak_ada_resi      0.825     0.825     0.825        40
+
+      accuracy                          0.833       120
+     macro avg      0.838     0.833     0.834       120
+  weighted avg      0.838     0.833     0.834       120
+
+confusion matrix (baris=sebenarnya, kolom=prediksi) ['ada_resi', 'bukan_resi', 'tidak_ada_resi']:
+[[33  4  3]
+ [ 2 34  4]
+ [ 1  6 33]]
+
+BAGIAN 2 — Perbandingan algoritma (urut akurasi uji):
+1. SVM RBF C=5: latih 0.998 | uji 0.833 | CV5 0.812
+2. Random Forest 200: latih 0.998 | uji 0.817 | CV5 0.792
+3. Deep Learning (MLP): latih 0.998 | uji 0.775 | CV5 0.781
+4. SVM Linear C=1: latih 0.998 | uji 0.758 | CV5 0.752
+5. Logistic Regression: latih 0.998 | uji 0.758 | CV5 0.762
+6. GaussianNB: latih 0.792 | uji 0.750 | CV5 0.735
+7. Decision Tree d=4: latih 0.829 | uji 0.633 | CV5 0.581
+8. kNN k=5: latih 0.733 | uji 0.608 | CV5 0.615
+
+BAGIAN 3 — Epoch model pendamping (Nystroem + SGD)
+terbaik: epoch 28 akurasi uji 0.842; epoch terakhir 50: latih 0.950 uji 0.833
+(tabel lengkap di hasil_epoch_svm.txt)

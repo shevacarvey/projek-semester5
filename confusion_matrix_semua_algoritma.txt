@@ -1,0 +1,43 @@
+Confusion matrix SEMUA algoritma (data test yang sama)
+Baris = sebenarnya, kolom = prediksi ['ada_resi', 'bukan_resi', 'tidak_ada_resi']
+
+SVM RBF C=5
+[[33  4  3]
+ [ 2 34  4]
+ [ 1  6 33]]
+
+Random Forest 200
+[[33  6  1]
+ [ 2 35  3]
+ [ 2  8 30]]
+
+Deep Learning (MLP)
+[[33  4  3]
+ [ 2 29  9]
+ [ 2  7 31]]
+
+SVM Linear C=1
+[[35  3  2]
+ [ 3 29  8]
+ [ 3 10 27]]
+
+Logistic Regression
+[[33  3  4]
+ [ 4 28  8]
+ [ 3  7 30]]
+
+GaussianNB
+[[33  5  2]
+ [ 7 26  7]
+ [ 2  7 31]]
+
+Decision Tree d=4
+[[24 10  6]
+ [ 1 30  9]
+ [ 5 13 22]]
+
+kNN k=5
+[[36  4  0]
+ [11 28  1]
+ [12 19  9]]
+
